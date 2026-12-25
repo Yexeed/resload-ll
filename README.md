@@ -31,7 +31,7 @@ Changes to existing files are picked up. Newly added or deleted files are not, b
 
 ## Install
 
-Download the artifact `.zip` from Actions (or build with `xmake`) and either:
+Download `resload-ll-client-windows-x64.zip` from Releases (or build with `xmake`) and either:
 - import the `.zip` in BedrockOnLinux's Mods tab, or
 - unpack `resload-ll/` into `<minecraft-dir>/mods/`.
 
