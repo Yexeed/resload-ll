@@ -1,0 +1,14 @@
+/.xmake/
+/build/
+/bin/
+/.idea/
+/.vs/
+/.vscode/
+*.obj
+*.o
+*.dll
+*.lib
+*.exp
+*.pdb
+*.ilk
+*.log
